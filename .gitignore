@@ -1,0 +1,4 @@
+.env
+node_modules
+otp_success_*.json
+otp_all_*.json

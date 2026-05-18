@@ -1,0 +1,12 @@
+{
+  "name": "otp-history-fetcher",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun index.js",
+    "dev": "bun --watch index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0"
+  }
+}
